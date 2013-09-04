@@ -1,3 +1,5 @@
+This project was moved from http://code.google.com/p/django-apache-ftp-sql/
+
 Administration accounts for manage Django projects on production server ( Apache2, Proftpd and Mysql,.. )
 
 Base property:
