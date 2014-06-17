@@ -33,3 +33,6 @@ Feature:
 *     postgres support
 *     crypto proftpd
 *     automation 
+
+Something as Landscape from Canonical for Ubuntu:
+![Landscape Ubuntu](https://dl.dropboxusercontent.com/u/735293/landscape2.png)
