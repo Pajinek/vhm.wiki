@@ -35,4 +35,4 @@ Feature:
 *     automation 
 
 Something as Landscape from Canonical for Ubuntu:
-![Landscape Ubuntu](https://dl.dropboxusercontent.com/u/735293/landscape2.png)
+![Landscape Ubuntu](https://raw.githubusercontent.com/Pajinek/vhm/master/doc/images/landscape.png)
