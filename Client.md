@@ -46,6 +46,8 @@ And then you can run command for check tasks
 # vhm_check.py -vvv
 ```
 
+![client added](https://raw.githubusercontent.com/Pajinek/vhm/master/doc/images/client_add.png)
+
 ## Run remote command
 
 Basic functionality is remote running script. Go to server on following page [Home  > Xmlrpc  > Action servers  > Add action server](http://localhost/admin/xmlrpc/actionserver/add/) and create script. Only fill field Command, Command Type is set default to value "0"
