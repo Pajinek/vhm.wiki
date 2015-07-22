@@ -71,3 +71,6 @@ Mem: 11989104 11741576 247528 1759112 384048 4773192
 -/+ buffers/cache: 6584336 5404768
 Swap: 6037500 70724 5966776
 ```
+
+
+![client command](https://raw.githubusercontent.com/Pajinek/vhm/master/doc/images/client_run.png)
