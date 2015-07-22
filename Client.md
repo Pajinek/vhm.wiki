@@ -9,7 +9,7 @@ Client runs as separate system, which is registered to server and communicates b
 # pip install vhm-client
 ``` 
 
-When you run command vhm_check.py the configure file is created with default values.
+2) When you run command vhm_check.py the configure file is created with default values.
 
 ```
 # vhm_check.py 
@@ -31,7 +31,7 @@ file = /etc/uwsgi/config.xml
 [smtp]
 ```
 
-Now set your server and token, that you create on [server](http://localhost/admin/core/server/add/) by WebUI.
+3) Now set your server and token, that you create on [server](http://localhost/admin/core/server/add/) by WebUI.
 
 ```
 ...
@@ -43,7 +43,29 @@ server = hostname
 And then you can run command for check tasks
 
 ```
-vhm_check.py -vvv
+# vhm_check.py -vvv
 ```
 
+## Run remote command
 
+Basic functionality is remote running script. Go to server on following page [Home  > Xmlrpc  > Action servers  > Add action server](http://localhost/admin/xmlrpc/actionserver/add/) and create script. Only fill field Command, Command Type is set default to value "0"
+
+```
+Command: free
+```
+
+On client run command
+
+```
+# vhm_check.py
+```
+
+And on WebUi you find result of the command
+
+Result:
+```
+total used free shared buffers cached
+Mem: 11989104 11741576 247528 1759112 384048 4773192
+-/+ buffers/cache: 6584336 5404768
+Swap: 6037500 70724 5966776
+```
