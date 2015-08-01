@@ -2,12 +2,19 @@ Client runs as separate system, which is registered to server and communicates b
 
 # Step by step
 
-1) Install client packages from pip or from github
+1) Install client packages from pip
 
 ```
 # apt-get install python-dev python-pip -y
 # pip install vhm-client
 ``` 
+
+or from github following steps for installation.
+
+```
+# apt-get install python-psutil python-dev subversion -y
+# svn co https://github.com/Pajinek/vhm/trunk/tools
+```
 
 2) When you run command vhm_check.py the configure file is created with default values.
 
